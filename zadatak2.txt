@@ -1,0 +1,11 @@
+Drugi projekat
+
+Zadatak 9: Kreirati Web server koji klijentu omogućava pretraživanje pesama uz pomoć Spotify API-a. 
+Pretraga pesama se može vršiti pomoću filtera koji se definišu u okviru query-a. 
+Spisak pesama koje zadovoljavaju kriterijum se vraćaju kao odgovor klijentu (umesto spiska pesama je moguće vratiti spisak albuma). 
+Svi zahtevi serveru se šalju preko browser-a korišćenjem GET metode. 
+Ukoliko navedena pesma ne postoji, prikazati grešku klijentu. 
+Za drugi projekat timovi treba da implementiraju isti zadatak koji su imali za prvi projekat, 
+uz izmenu da sada treba koristiti taskove i asinhrone operacije (tamo gde to ima smisla). 
+Za obradu kod koje taskovi nemaju smisla treba zadržati klasične niti. 
+Dozvoljeno je korišćenje mehanizama za međusobno zaključavanje i sinhronizaciju.
